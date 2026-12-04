@@ -1,5 +1,5 @@
 const TOTAL_ENTRIES = 719;
-const FAMILY_NAMES = ["スライム系","ドラゴン系","自然系","魔獣系","物質系","悪魔系","ゾンビ系","ブレイク系","？？？系"];
+const FAMILY_NAMES = ["スライム系","ドラゴン系","魔獣系","自然系","悪魔系","ゾンビ系","物質系","ブレイク系","？？？系"];
 const $ = (id) => document.getElementById(id);
 const state = { monsters: [], query: "", family: "", rank: "", size: "" };
 
