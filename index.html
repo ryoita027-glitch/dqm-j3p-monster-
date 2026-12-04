@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101319">
+  <meta name="description" content="ドラゴンクエストモンスターズ ジョーカー3 プロフェッショナル 非公式モンスター図鑑">
+  <title>DQM J3P MONSTER ARCHIVE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="トップ">
+      <span class="brand-mark">J3P</span>
+      <span class="brand-copy"><b>MONSTER ARCHIVE</b><small>PROFESSIONAL EDITION</small></span>
+    </a>
+    <div class="top-meta"><span class="live-dot"></span> FAN DATABASE <span class="divider">/</span> JAPANESE</div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-kicker">DRAGON QUEST MONSTERS · JOKER 3 PROFESSIONAL</div>
+      <h1>MONSTER<br><em>ENCYCLOPEDIA</em></h1>
+      <p class="hero-desc">未知の出会いを、すべて記録する。</p>
+      <div class="hero-bottom">
+        <div class="hero-stat"><strong id="total-count">719</strong><span>LIBRARY ENTRIES</span></div>
+        <div class="hero-stat"><strong id="registered-count">0</strong><span>DATA REGISTERED</span></div>
+        <div class="hero-stat"><strong id="image-count">0</strong><span>3D CAPTURES</span></div>
+        <div class="hero-note">図鑑データ・画像は確認できたものから順次登録します。</div>
+      </div>
+    </section>
+
+    <section class="catalog" aria-label="モンスター図鑑">
+      <div class="section-head">
+        <div><span class="eyebrow">DATABASE / 01</span><h2>モンスターリスト</h2></div>
+        <div class="result-count"><b id="visible-count">0</b><span> ENTRIES</span></div>
+      </div>
+
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="モンスター名・図鑑番号で検索" autocomplete="off"><kbd>SEARCH</kbd></label>
+        <select id="family-filter" aria-label="系統で絞り込み"><option value="">すべての系統</option></select>
+        <select id="rank-filter" aria-label="ランクで絞り込み"><option value="">すべてのランク</option></select>
+        <select id="size-filter" aria-label="サイズで絞り込み"><option value="">すべてのサイズ</option><option>S</option><option>M</option><option>G</option><option>超G</option></select>
+      </div>
+
+      <div class="catalog-meta"><span>NO. <b id="range-label">001 — 719</b></span><span>表示順：図鑑番号</span></div>
+      <div id="monster-grid" class="monster-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><b>該当するモンスターがありません</b><span>検索条件を変更してください。</span></div>
+      <div class="load-note" id="load-note">図鑑データを読み込み中…</div>
+    </section>
+  </main>
+
+  <footer><span>DQM J3P MONSTER ARCHIVE</span><span>UNOFFICIAL FAN PROJECT · NOT AFFILIATED WITH SQUARE ENIX / NINTENDO</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
