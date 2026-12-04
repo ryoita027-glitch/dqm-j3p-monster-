@@ -9,9 +9,9 @@ Build a searchable, responsive catalog for all 719 in-game library entries, with
 ## Current status
 
 - [x] Repository initialized
-- [ ] Verify the canonical 719-entry roster and in-game numbering
-- [ ] Build the responsive encyclopedia UI
-- [ ] Populate verified monster metadata
+- [ ] Verify the canonical 719-entry roster and in-game numbering (source datasets include additional non-library species)
+- [x] Build the responsive encyclopedia UI
+- [ ] Populate verified monster metadata after matching the exact 719 library sequence
 - [ ] Capture and review 3D-model images for all entries
 
 ## Image policy
