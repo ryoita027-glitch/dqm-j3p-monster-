@@ -1,0 +1,8 @@
+{
+  "name": "dqm-j3p-monster-archive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate:data": "node scripts/validate-data.mjs"
+  }
+}
