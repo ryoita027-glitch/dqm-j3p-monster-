@@ -12,7 +12,13 @@ Build a searchable, responsive catalog for all 719 in-game library entries, with
 - [ ] Verify the canonical 719-entry roster and in-game numbering (source datasets include additional non-library species)
 - [x] Build the responsive encyclopedia UI
 - [ ] Populate verified monster metadata after matching the exact 719 library sequence
+- [x] Define detailed record fields for synthesis, traits, skills, and acquisition
+- [x] Add a data validator for duplicate numbers, invalid categories, missing provenance, and missing image files
 - [ ] Capture and review 3D-model images for all entries
+
+## Data quality
+
+The record schema is documented in `docs/MONSTER_RECORD_SCHEMA.md`. Run `npm run validate:data` to check catalog integrity. An incomplete roster is reported as incomplete rather than treated as an error; invalid or duplicate records fail validation.
 
 ## Image policy
 
