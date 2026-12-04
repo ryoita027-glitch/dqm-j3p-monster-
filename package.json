@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "validate:data": "node scripts/validate-data.mjs",
+    "import:captures": "node scripts/import-captures.mjs",
     "start": "node scripts/serve.mjs"
   }
 }
