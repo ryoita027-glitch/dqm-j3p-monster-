@@ -5,7 +5,7 @@
 
 /* Detail dialog and keyboard-accessible catalog cards */
 .monster-card{display:block;width:100%;padding:0;text-align:left;color:inherit;font:inherit}
-.monster-visual,.monster-info{display:block}
+.monster-visual{display:grid}.monster-info{display:block}
 .monster-dialog{width:min(900px,calc(100% - 28px));max-height:min(88vh,900px);padding:0;border:1px solid #596575;border-radius:5px;background:#151b24;color:var(--text);box-shadow:0 24px 90px #000b}
 .monster-dialog::backdrop{background:#070a0fdd;backdrop-filter:blur(5px)}
 .dialog-close{position:sticky;float:right;top:12px;margin:12px 12px -48px 0;width:36px;height:36px;border:1px solid var(--line);background:#202936;color:var(--text);font-size:25px;line-height:1;cursor:pointer;z-index:3}
